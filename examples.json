@@ -319,24 +319,6 @@
             "地下街について"
         ]
     },
-    "七": {
-        "translation": "書?",
-        "examples": [
-            "書き記すは"
-        ],
-        "sources": [
-            "unicode文"
-        ]
-    },
-    "专": {
-        "translation": "延?",
-        "examples": [
-            "生き延びるため"
-        ],
-        "sources": [
-            "unicode文"
-        ]
-    },
     "卋": {
         "translation": "像/王?",
         "examples": [
@@ -702,24 +684,6 @@
             "エラーページ"
         ]
     },
-    "丠": {
-        "translation": "継?",
-        "examples": [
-            "受け継がれし"
-        ],
-        "sources": [
-            "unicode文"
-        ]
-    },
-    "业": {
-        "translation": "葉?",
-        "examples": [
-            "言葉"
-        ],
-        "sources": [
-            "unicode文"
-        ]
-    },
     "勼": {
         "translation": "護?",
         "examples": [
@@ -781,6 +745,24 @@
         ],
         "sources": [
             "うつろいのしるべ"
+        ]
+    },
+    "专": {
+        "translation": "延?",
+        "examples": [
+            "生き延びるため"
+        ],
+        "sources": [
+            "unicode文"
+        ]
+    },
+    "丠": {
+        "translation": "継?",
+        "examples": [
+            "受け継がれし"
+        ],
+        "sources": [
+            "unicode文"
         ]
     }
 }
